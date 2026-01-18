@@ -1,0 +1,1 @@
+[List of players (NOT characters) in the SMP)
