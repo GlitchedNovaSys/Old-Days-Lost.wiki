@@ -1,1 +1,1 @@
-Welcome to the Old-Days-Lost wiki!
+Welcome to the Old Days Lost SMP wiki!
